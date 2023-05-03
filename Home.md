@@ -1,0 +1,1 @@
+This wiki is associated with the IIIF 3D TSG GitHub file and issue repository. To begin with, this space will be used to curate lists of resources and affiliations important to the TSG. Over time information from linked Google Docs or other documentation will hopefully be migrated to this space.
