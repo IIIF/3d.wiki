@@ -13,4 +13,4 @@ Initial properties suggested for this 3D coordinate system
 ### Concept of a "scene"
 From [issue #20](https://github.com/IIIF/3d/issues/20)
 
-"From IIIF TSG Meeting 4/19: It may be reasonable to assume/propose the existence of a resource "that is not a canvas," AKA a Scene, to describe the space that is described by the coordinate system above. A scene would be somewhat parallel in usage to a canvas but has significant differences from it (centered at origin, infinite and boundless, etc.)."
+From IIIF TSG Meeting 4/19: "assume/propose the existence of a resource 'that is not a canvas,' AKA a Scene, to describe the space that is described by the coordinate system above. A scene would be somewhat parallel in usage to a canvas but has significant differences from it (centered at origin, infinite and boundless, etc.)."
