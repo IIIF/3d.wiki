@@ -26,6 +26,7 @@ These are other important demos and protoypes, often created by 3D TSG members, 
 - [Google Form 3D User Stories Response Log](https://docs.google.com/spreadsheets/d/1_kt5THS8M1T_nth16VG1PaM6If6CRewBioJ3zFW_CbQ/edit#gid=1028387312)
 - [IIIF Canvas and Scene Ideas](https://docs.google.com/document/d/1LnLaYFE7ksNb7Tk2wf8yfw1nmTpW1Hy58E41f__DS18/edit?usp=sharing)
 - [Glossary of Terms](https://docs.google.com/document/d/1wCtQxbfr9xV6CenaN88OfZbCc5RxgLx-r_vzO0OHodc/edit)
+- [Primer on IIIF & Web Annotation](https://docs.google.com/presentation/d/1U5vSmC-Uj0uKTS9GGWQrHOTNDDnKpnvL6T8LlYheSEw/edit#slide=id.p)
 
 ### Initial TSG analysis documents
 - [Requirements for Annotation in a 3D Environment](https://docs.google.com/document/d/1ZhUyevjFEet8nefvYEZH1b4xuv9x0iHBaw7DRMD7sbg/edit#)
