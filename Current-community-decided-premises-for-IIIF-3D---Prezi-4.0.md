@@ -15,6 +15,8 @@ From [issue #20](https://github.com/IIIF/3d/issues/20)
 
 From IIIF TSG Meeting 4/19: "assume/propose the existence of a resource 'that is not a canvas,' AKA a Scene, to describe the space that is described by the coordinate system above. A scene would be somewhat parallel in usage to a canvas but has significant differences from it (centered at origin, infinite and boundless, etc.)."
 
+Per 5/30 Pre-Workshop Meeting, to summarize previous discussions:
+
 * There is such a thing as a Scene
 * Things can be annotated within the Scene
 * Scenes are different from canvases
