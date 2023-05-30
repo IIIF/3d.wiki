@@ -2,6 +2,12 @@ This wiki is associated with the IIIF 3D Technical Standards Group (TSG) GitHub 
 
 To begin with, this space will be used to curate lists of resources and affiliations important to the TSG. Over time information from linked Google Docs or other documentation will hopefully be migrated to this space.
 
+These resources are meant as background for current discussion in the IIIF 3D TSG group.
+
+Some decisions have already been made by the community involved in the IIIF 3D TSG; to see the latest shared decisions see this wiki page:
+- **[Current community decided premises for IIIF 3D Prezi 4.0](https://github.com/IIIF/3d/wiki/Current-community-decided-premises-for-IIIF-3D---Prezi-4.0)**
+
+
 ## Experiments and Demos Created Directly as TSG Effort ##
 
 These are demos and prototypes that are connected to issues that can be found in this repository and relate to the current (2023) experimentation phase of the 3D TSG. 
