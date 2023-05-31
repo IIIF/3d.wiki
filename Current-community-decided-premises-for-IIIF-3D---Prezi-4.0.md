@@ -20,3 +20,7 @@ Per 5/30 Pre-Workshop Meeting, to summarize previous discussions:
 * There is such a thing as a Scene
 * Things can be annotated within the Scene
 * Scenes are different from canvases
+
+Per 5/31 TSG Meeting:
+
+* Try to use `painting` motivation for most (all?) annotation use cases where it's possible to use it (or in other words, let's start with `painting` as our default motivation unless strong reasons otherwise)
